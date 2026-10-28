@@ -1,31 +1,34 @@
 # 👋 Hi there, I'm Luis Gabrielle (Astr-oIT)
 
-### | 🎨 UI/UX Designer | 💻 Frontend & Mobile Developer 
+### 🎨 UI/UX Designer · 💻 Developer · 🤖 Creative Tech Content Creator
 
-I bridge the gap between aesthetic design and functional code. I specialize in building high-performance web and mobile applications that don't just work—they look stunning.
+**Creativity meets technology.**
 
-UI/UX Expert: Crafting high-fidelity, user-centric interfaces with a focus on Apple-inspired glassmorphism and seamless user journeys.
+I'm a UI/UX Designer, Developer, and Creative Tech Content Creator exploring the intersection of **AI, design, and code**. Through `astr_oit`, I share AI-powered creative experiments, cinematic storytelling, developer humor, and bite-sized lessons about building better digital experiences.
 
-Frontend Specialist: Transforming complex designs into reality using Next.js, React, and Tailwind CSS.
+I enjoy turning ideas into interfaces, bringing designs to life with code, and experimenting with how AI is changing the creative process.
 
-Mobile Developer: Building cross-platform solutions with Flutter and React Native.
+### ✨ What I Create
 
-Motion Enthusiast: Breathing life into interfaces with GSAP and Three.js for immersive, interactive experiences.
-
-### 🕹️ Connect with Me
-
-<div align="left">
-  <a href="https://discord.com/users/950988892302106655">
-    <img src="https://lanyard.kyrie25.dev/api/950988892302106655?imgStyle=window&animatedDecoration=true&showDisplayName=true&showCollectibles=true&animatedCollectibles=true&hideBanner=false&gradient=1a1b26-7aa2f7-bb9af7&borderRadius=15px" alt="Luis Gabrielle's Discord" width="50%" />
-  </a>
-</div>
+- 🤖 **AI Experiments & Storytelling** — Exploring AI tools, creative workflows, and the future of design and development.
+- 🎨 **UI/UX Design** — Sharing design concepts, usability insights, and the little details that make digital products better.
+- 💻 **Coding & Developer Life** — Building web and mobile applications, experimenting with new technologies, and sharing relatable developer moments.
+- 🎬 **Creative Tech Content** — Creating AI-generated videos, character-driven skits, and visual experiments that make technology entertaining.
+- 🌀 **Interactive Experiences** — Exploring motion design, GSAP, Three.js, and immersive web interfaces.
 
 
-## 🚀 Skills & Tools
+### 🚀 Currently Exploring
 
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,react,flutter,nextjs,ts,js,php,mysql,firebase,tailwind,bootstrap,github,git,vscode,androidstudio" alt="skills"/>
-</p>
+- AI-assisted design and development workflows
+- Generative AI video and visual storytelling
+- Motion design with GSAP and Three.js
+- Building creative, responsive, user-centered digital experiences
+
+### 🌐 Find Me Online
+
+- 🎥 **TikTok:** [@astr_oit](https://www.tiktok.com/@astr_oit)
+- 💻 **GitHub:** [@astr-oit](https://github.com/astr-oit)
 
 ---
 
+*Design creatively. Build thoughtfully. Experiment fearlessly.* ✨
