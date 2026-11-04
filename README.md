@@ -26,8 +26,9 @@ I enjoy turning ideas into interfaces, bringing designs to life with code, and e
 
 ### 🌐 Find Me Online
 
-- 🎥 **TikTok:** [@astr_oit](https://www.tiktok.com/@astr_oit)
-- 💻 **GitHub:** [@astr-oit](https://github.com/astr-oit)
+[![Behance](https://img.shields.io/badge/Behance-luis--gabrielle-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/luis-gabrielle)
+[![Figma](https://img.shields.io/badge/Figma-@astroit-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/@astroit)
+[![TikTok](https://img.shields.io/badge/TikTok-@astr__oit-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@astr_oit)
 
 ---
 
