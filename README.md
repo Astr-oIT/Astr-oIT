@@ -35,14 +35,6 @@
 
 <p align="center">Also: Affinity · Canva · GSAP · Claude Code</p>
 
-## 🎈 Featured work
-
-- **InfoAlanya:** web redesign and Vue.js frontend, plus a mobile homepage concept
-- **Kids Cancervive:** app redesign
-- **LumiK:** branding and UI for an LED banner app
-
-*Case studies coming soon.*
-
 ## 🌙 Find me
 
 [LinkedIn](https://www.linkedin.com/in/luisgabrielle) · [Behance](https://www.behance.net/luis-gabrielle) · [GitHub](https://github.com/Astr-oIT) · [Figma](https://www.figma.com/@astroit) · Portfolio (coming soon)
