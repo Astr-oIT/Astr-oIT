@@ -1,35 +1,52 @@
-# 👋 Hi there, I'm Luis Gabrielle (Astr-oIT)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img alt="Clouds, a jet with contrails and birds floating across the sky" src="assets/banner-light.png" width="100%">
+</picture>
 
-### 🎨 UI/UX Designer · 💻 Developer · 🤖 Creative Tech Content Creator
+<h1 align="center">Hi, I'm Luis Gabrielle 👋</h1>
 
-**Creativity meets technology.**
+<p align="center">I design and build products that feel light as air.</p>
 
-I'm a UI/UX Designer, Developer, and Creative Tech Content Creator exploring the intersection of **AI, design, and code**. Through `astr_oit`, I share AI-powered creative experiments, cinematic storytelling, developer humor, and bite-sized lessons about building better digital experiences.
+<p align="center"><b>UI/UX Designer · Developer</b></p>
 
-I enjoy turning ideas into interfaces, bringing designs to life with code, and experimenting with how AI is changing the creative process.
+## ☁️ About me
 
-### ✨ What I Create
+**Creativity meets technology.** I'm Luis Gabrielle (Astr-oIT), exploring the intersection of **AI, design, and code**. I enjoy turning ideas into interfaces, bringing designs to life with code, and experimenting with how AI is changing the creative process.
 
-- 🤖 **AI Experiments & Storytelling** — Exploring AI tools, creative workflows, and the future of design and development.
-- 🎨 **UI/UX Design** — Sharing design concepts, usability insights, and the little details that make digital products better.
-- 💻 **Coding & Developer Life** — Building web and mobile applications, experimenting with new technologies, and sharing relatable developer moments.
-- 🎬 **Creative Tech Content** — Creating AI-generated videos, character-driven skits, and visual experiments that make technology entertaining.
-- 🌀 **Interactive Experiences** — Exploring motion design, GSAP, Three.js, and immersive web interfaces.
+## ✨ What I create
 
+- **AI experiments & storytelling:** AI tools, creative workflows, and the future of design and development
+- **UI/UX design:** design concepts, usability insights, and the little details that make products better
+- **Coding & developer life:** web and mobile apps, new technologies, and relatable developer moments
+- **Interactive experiences:** motion design, GSAP, Three.js, and immersive web interfaces
 
-### 🚀 Currently Exploring
+## 🔭 Currently exploring
 
 - AI-assisted design and development workflows
 - Generative AI video and visual storytelling
 - Motion design with GSAP and Three.js
 - Building creative, responsive, user-centered digital experiences
 
-### 🌐 Find Me Online
+## 🎨 Tools I use
 
-[![Behance](https://img.shields.io/badge/Behance-luis--gabrielle-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/luis-gabrielle)
-[![Figma](https://img.shields.io/badge/Figma-@astroit-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/@astroit)
-[![TikTok](https://img.shields.io/badge/TikTok-@astr__oit-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@astr_oit)
+<p align="center">
+  <img alt="Figma, Photoshop, HTML, CSS, JavaScript, TypeScript, Vue, Next.js, Tailwind CSS, Three.js" src="https://skillicons.dev/icons?i=figma,ps,html,css,js,ts,vue,nextjs,tailwind,threejs">
+</p>
 
----
+<p align="center">Also: Affinity · Canva · GSAP · Claude Code</p>
 
-*Design creatively. Build thoughtfully. Experiment fearlessly.* ✨
+## 🎈 Featured work
+
+- **InfoAlanya:** web redesign and Vue.js frontend, plus a mobile homepage concept
+- **Kids Cancervive:** app redesign
+- **LumiK:** branding and UI for an LED banner app
+
+*Case studies coming soon.*
+
+## 🌙 Find me
+
+[LinkedIn](https://www.linkedin.com/in/luisgabrielle) · [Behance](https://www.behance.net/luis-gabrielle) · [GitHub](https://github.com/Astr-oIT) · [Figma](https://www.figma.com/@astroit) · Portfolio (coming soon)
+
+<!-- When the portfolio is live, replace "Portfolio (coming soon)" with [Portfolio](https://YOUR-URL) -->
+
+<p align="center"><i>Design creatively. Build thoughtfully. Experiment fearlessly.</i></p>
